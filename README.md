@@ -23,9 +23,8 @@ EdgeTX 2.11 or newer, on a radio with a color 480×272 screen. Tested on a Hello
 
 1. Connect the radio in USB Storage (SD) mode.
 2. Copy `SCRIPTS/TOOLS/snetty.lua` to `/SCRIPTS/TOOLS/` on the SD card.
-3. Delete any old `snetty.luac` in that folder.
-4. Eject the radio.
-5. Open **SYS** (long press) > **Tools** > **Sky Raid**.
+3. Eject the radio.
+4. Open **SYS** (long press) > **Tools** > **Sky Raid**.
 
 ## Controls
 
